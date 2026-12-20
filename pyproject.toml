@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "agent-temporal-memory"
+version = "0.1.0"
+description = "Temporal memory library and agent that answers what is true as of a date using event time, ingestion time, validity windows, source reliability, corrections and retractions with provenance and stale abstention, benchmarked on 50 out-of-order, future-dated and conflicting memory sequences against similarity, latest-ingested and latest-event baselines, with a live timeline UI and zero required dependencies."
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+agent-temporal-memory = "agent_temporal_memory.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
